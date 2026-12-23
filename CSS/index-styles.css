@@ -1,8 +1,14 @@
 body {
     background-color: antiquewhite;
 }
+
 #MyName {
     color: darkblue;
     text-align: center;
     font-size: large;
+}
+
+#mainHR {
+    color: darkred;
+    border: solid;
 }
