@@ -5,7 +5,7 @@ body {
 #MyName {
     color: darkblue;
     text-align: center;
-    font-size: larger;
+    font: 120;
 }
 
 #role {
