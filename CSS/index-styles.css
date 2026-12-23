@@ -5,7 +5,19 @@ body {
 #MyName {
     color: darkblue;
     text-align: center;
+    font-size: larger;
+}
+
+#role {
+    color: darkblue;
+    text-align: center;
     font-size: large;
+}
+
+#phoneEmail {
+    color: darkblue;
+    text-align: center;
+    font-size: medium;
 }
 
 #mainHR {
